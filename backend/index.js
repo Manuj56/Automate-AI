@@ -32,7 +32,7 @@ app.use("/api/integrations", integrationRouter);
 app.use("/api/payment", paymentRouter);
 
 
-app.listen(PORT, "0.0.0.0", () => {
+app.listen(PORT, () => {
   console.log(`AutoMate AI API running at ${PORT}`);
 
   connectDB().catch((error) => {
