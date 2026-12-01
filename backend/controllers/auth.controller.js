@@ -4,11 +4,11 @@ import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 import { app } from "../config/firebase.js";
 
-
 const cookieOptions = {
   httpOnly: true,
-  secure: false,
-  sameSite: "strict",
+  secure: true,
+  sameSite: "none",
+  path: "/",
   maxAge: 7 * 24 * 60 * 60 * 1000,
 };
 
